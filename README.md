@@ -53,17 +53,6 @@ Demo 使用 `demo/six_windows.npz` 中的六条固定测试窗口特征和训练
 
 陀螺仪 100% 缺失时，概率融合的 Macro-F1 为 77.92%，拼接为 72.06%。报告中降幅用未舍入得分计算，单位为百分点。
 
-## 提交仓库链接
-
-解压交付包后，Git 主分支为 `main`。如需提交 GitHub 链接，在你的账号或课程组织下创建空仓库，复制该仓库的 HTTPS 地址，替换以下命令中的地址。
-
-```powershell
-git remote add origin https://github.com/YOUR-ACCOUNT/YOUR-REPOSITORY.git
-git push -u origin main
-```
-
-确认老师能打开远程仓库页面，将该页面链接和报告、PPT 一起提交。
-
 ## 引用与分工
 
 - 数据来源为 Reyes-Ortiz 等发布的 Human Activity Recognition Using Smartphones。演示包中的六条统计特征来自官方测试集。 [UCI 数据集与许可](https://doi.org/10.24432/C54S4K)
